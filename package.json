@@ -37,12 +37,12 @@
     "url": "https://github.com/penjj/vue-commitlint/issues"
   },
   "devDependencies": {
-    "@types/node": "^20.5.8",
-    "@penjj/eslint-config": "^0.3.1",
-    "simple-git-hooks": "^2.9.0",
-    "prettier": "^3.0.0",
+    "@penjj/eslint-config": "^0.3.7",
+    "@types/node": "^20.19.39",
+    "chalk": "^5.6.2",
     "lint-staged": "^14.0.1",
-    "chalk": "^5.3.0"
+    "prettier": "^3.8.3",
+    "simple-git-hooks": "^2.13.1"
   },
   "eslintConfig": {
     "extends": "@penjj"
